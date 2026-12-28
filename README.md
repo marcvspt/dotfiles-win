@@ -20,7 +20,7 @@ winget install --id Git.Git -e
 Abre una terminal nueva y sustituye `USUARIO` y `REPO`:
 
 ```powershell
-git clone https://github.com/USUARIO/REPO.git entorno
+git clone https://github.com/marcvspt/dotfiles-win.git entorno
 cd entorno
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
